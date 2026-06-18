@@ -1,0 +1,1 @@
+ALTER TABLE "cart" ADD COLUMN "price" integer NOT NULL;
